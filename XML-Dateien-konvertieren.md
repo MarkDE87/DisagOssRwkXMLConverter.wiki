@@ -13,9 +13,10 @@ Das Skript legt nun einen Unterordnder mit der Bezeichnung "RWK_YY-MM-DD" und Da
 
 ## Ergebnis der Konvertierung:
 Fehlerfall:
-Gab es bei der Konvertierung einen Fehler besitzt die Datei den Prefix "Fehler_.txt" Öffnet man die Textdatei sieht man auch warum die Konvertierung fehlerhaft war. 
+Gab es bei der Konvertierung einen Fehler besitzt die Datei den Prefix "Fehler_Dateinam.txt" Öffnet man die Textdatei sieht man warum die Konvertierung fehlerhaft war. Es wird die Passnummer überprüft, die für den Upload in den Onlinemelder wichtig ist.
 
 Erfolgsfall:
-Gab es keine Problem besitzt die Datei den Name ".txt"
+Gab es keine Problem besitzt die Datei den Name den Orginalnamen der XML nur mit der Endung "Dateiname.txt"
 
 ## Konvertierung automatisieren:
+Um die Konvertierung zu automatisieren kann das Powershell Skript ".ps" in den Autostart von Windows mitaufgenommen werden. Das Skript wird beim Hochfahren von Windows gestartet und es läuft eine Schleife die regelmäßig das Verzeichnis überprüft und neue XML konvertiert.
