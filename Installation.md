@@ -1,5 +1,5 @@
 # Vorbereitung Powershell:
-Im nächste Schritt müsst ihr eure Powershell konfigurieren um die Skripte auch ausführen zu können. Hintergrund Standardmäßig ist das ausführen von Powershell Skripten auf dem Rechner deaktiviert. Daher müsst ihr dies in der Powershell zulassen.
+Im nächste Schritt müsst ihr eure Powershell konfigurieren um die Skripte auch ausführen zu können. Standardmäßig ist das ausführen von Powershell Skripten auf dem Rechner deaktiviert. Daher müsst ihr dies in der Powershell zulassen.
 Dazu öffnet ihr die Powershell Console mittels Rechtsklick als "Administrator ausführen".
 
 Bild002
