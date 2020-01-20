@@ -3,7 +3,7 @@ In der Disag Opticscore Software wird mittels der Funktion Ergbenisse -> XML Dat
 Bild007
 
 Konvertierung:
-Wenn ihr nun das Powershell Skript "DisagOSS_RwkXml_Converter.ps1" mittels Rechtsklick -> "Mit Powersehll" ausführt, werden die XML Dateien in das RWK Onlinemelder Format konvertiert.
+Wenn ihr nun das Powershell Skript "DisagOSS_RwkXml_Converter.ps1" mittels Rechtsklick -> "Mit Powershell" ausführt, werden die XML Dateien in das RWK Onlinemelder Format konvertiert.
 
 Hinweis: Es werden nur die XML Dateien mit der Wettkampfart Rundenwettkampf, Ligawettkampf konvertiert. Andere XML Dateien werden bleiben im Verzeichnis.
 
