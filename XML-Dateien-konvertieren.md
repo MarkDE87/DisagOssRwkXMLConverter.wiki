@@ -19,4 +19,4 @@ Erfolgsfall:
 Gab es keine Problem besitzt die Datei den Name den Orginalnamen der XML nur mit der Endung "Dateiname.txt"
 
 ## Konvertierung automatisieren:
-Um die Konvertierung zu automatisieren kann das Powershell Skript ".ps" in den Autostart von Windows mitaufgenommen werden. Das Skript wird beim Hochfahren von Windows gestartet und es läuft eine Schleife die regelmäßig das Verzeichnis überprüft und neue XML konvertiert.
+Um die Konvertierung zu automatisieren kann das Powershell Skript "DisagOSS_RwkXml_Thread.ps1" in den Autostart von Windows mitaufgenommen werden. Das Skript wird beim Hochfahren von Windows gestartet und es läuft in einer Schleife die regelmäßig alle paar Sekunden das Verzeichnis überprüft und neue XML Dateien automatisch konvertiert.
