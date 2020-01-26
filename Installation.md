@@ -13,6 +13,7 @@ Bild003
 Um das Tool zu verwenden zu können ladet ihr die beiden Powershell Skripte über die Funktion Download des GitHub Projekes herunter. Siehe auch nachfolgende Abbildung:
 
 Bild001
+![](https://ibb.co/zJTDJ1N)
 
 Die im .zip enthaltenen Skripte kopiert ihr das Disag XML Export Verzeichnis. Dazu ist es notwendig, dass ihr der Disag Opticscore Software unter Extras -> Optionen -> XML Ausgabeverzeichnis ein Verzeichnis hinterlegt habt. Am besten ein Verzeichnis nehmen worauf ihr auch Zugriff habt.
 
