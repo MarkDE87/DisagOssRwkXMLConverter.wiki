@@ -17,7 +17,7 @@ Um das Tool zu verwenden zu können ladet ihr die beiden Powershell Skripte übe
 
 Die im .zip enthaltenen Skripte kopiert ihr das Disag XML Export Verzeichnis. Dazu ist es notwendig, dass ihr der Disag Opticscore Software unter Extras -> Optionen -> XML Ausgabeverzeichnis ein Verzeichnis hinterlegt habt. Am besten ein Verzeichnis nehmen worauf ihr auch Zugriff habt.
 
-![](https://i.ibb.co/9qrZSWg/004.png)
+![](https://i.ibb.co/rfsKJgQ/011.png)
 
 Darin kopiert ihr dann die zwei Dateien mit der Endung .ps
 
